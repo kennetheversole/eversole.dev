@@ -13,6 +13,8 @@ This is a comprehensive record of the books I have read, thoughtfully cataloged 
     - Author: Max S. Bennett
 - [The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail](https://bookshop.org/p/books/the-innovator-s-dilemma-when-new-technologies-cause-great-firms-to-fail-clayton-m-christensen/9627feb7ecf91b3c)
     - Author: Clayton M. Christensen
+- [1929: Inside the Greatest Crash in Wall Street History—and How It Shattered a Nation](https://bookshop.org/p/books/1929-inside-the-greatest-crash-in-wall-street-history-and-how-it-shattered-a-nation-andrew-ross-sorkin/923106f6e82cd81e)
+    - Author: Andrew Ross Sorkin
 
 # 2025
 - [Outlive](https://bookshop.org/p/books/outlive-the-science-and-art-of-longevity-bill-gifford/8471d6ef5aae64a2)
